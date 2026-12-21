@@ -8,31 +8,12 @@ redirect_from:
   - /about.html
 ---
 
-<style>
-.kbd {
-  font-size: 0.95em;
-  padding: 0.1em 0.15em;
-  border-radius: 0.2em;
-  border: 1px solid #666;
-  box-shadow: 0.15em 0.15em #aaa;
-  background: white;
-  text-decoration: none;
-}
-</style>
-
 I am a tenure-track Assistant Professor in the [Department of Computer Science](https://www.uh.edu/nsm/computer-science/) at the [University of Houston](https://www.uh.edu).
 
-<!--div style="font-size: 0.95em; padding: 0.1em 0.50em; padding-top:6px; border-radius: 0.5em; border: 2px solid #ff3000; background: #f9f3decf" markdown="1">
-
-![Announcement](/assets/images/hiclipart_announcement.png){: width="30" } I'm hiring PhD students for Spring 2026 in the areas of <b>Automated Software Productivity</b> (code synthesis and translation) and <b>Code Reliability and Quality</b> (bug detection and security assurance). If you’re interested in these topics, please refer to this [page](PaSS). 
-
-
-
-</div-->
-<div style="font-size: 0.95em; padding: 0.1em 0.50em; padding-top:6px; border-radius: 0.5em; border: 2px solid #ff3000; background: #f9f3decf" markdown="1">
-![Announcement](/assets/images/hiclipart_announcement.png){: width="30" } If you're a current Master's student in the CS or a related department at UH and are interested in working with me on a research project, thesis, or capstone related to <b>Automated Software Productivity</b> (code synthesis and translation) and <b>Code Reliability and Quality</b> (bug detection and security assurance), feel free to reach out. Please note that we're not hiring for RA or TA positions at the moment, but I'd be happy to hear from you if you're looking for an advisor or a voluntary research experience and are interested in publishing in top-ranked conferences in the field.
+<div class="student-note" markdown="1">
+**For UH master's students:** If you're a current Master's student in the CS or a related department at UH and are interested in working with me on a research project, thesis, or capstone related to **Automated Software Productivity** (code synthesis and translation) and **Code Reliability and Quality** (bug detection and security assurance), feel free to reach out. Please note that we're not hiring for RA or TA positions at the moment, but I'd be happy to hear from you if you're looking for an advisor or a voluntary research experience and are interested in publishing in top-ranked conferences in the field.
 </div>
-<br/>
+
 Before that, I was a postdoctoral research associate in the [Systems Software Research Group](https://www.ssrg.ece.vt.edu/), Bradley Department of Electrical and Computer Engineering at [Virginia Tech](https://ece.vt.edu/), VA, USA, working with [Prof. Binoy Ravindran](https://binoyravindran.github.io/) on the intersection of security, program analysis, and formal methods. I received my Ph.D. in Computing and Information Sciences from [Rochester Institute of Technology (RIT)](https://rit.edu/), NY, USA, in 2023, under the supervision of [Dr. Mirakhorli](http://www.se.rit.edu/~mehdi/) with the focus on program synthesis and program analysis. In particular, my dissertation aimed at pushing the boundary of program synthesis and supporting a wide range of software developers with inter-procedural program synthesis.
 
 My [paper](https://ieeexplore.ieee.org/document/9678705) on program synthesis is the **First-place Award Winner** of the Research Competition at the 36th IEEE/ACM International Conference on Automated Software Engineering ([ASE’21](https://conf.researchr.org/home/ase-2021)).
@@ -40,42 +21,18 @@ My [paper](https://ieeexplore.ieee.org/document/9678705) on program synthesis is
 During my Ph.D., as a Research Intern, I had the privilege to collaborate with brilliant researchers at [Google](http://www.google.com) (Fall 2022) and [PARC](https://www.parc.com) (Spring 2022). 
 
 
-<!-- 
-![Announcement](/assets/images/hiclipart_announcement.png){: width="50" } <b>I'm on the job market for the next academic year (2025-26) for an assistant professor postition.</b> 
-Please find my [CV](/assets/docs/Ali Shokri-CV-2025.pdf), [research statement](/assets/docs/Ali Shokri-Research Statement.pdf), and [teaching statement](/assets/docs/Ali Shokri-Teaching Statement.pdf). -->
+## Research interests
 
-<!--div style="font-size: 0.95em; padding: 0.1em 0.50em; border-radius: 0.5em; border: 1px solid #3853a470; background: #f5f6f7cf;" markdown="1">
+- **Software Quality** \[[ICSE'25](https://arxiv.org/pdf/2501.17766)\] \[[OOPSLA'24](https://dl.acm.org/doi/10.1145/3649851)\] \[[ICSA'21](https://ieeexplore.ieee.org/document/9426773)\] \[[DepRes](https://arxiv.org/pdf/2108.01165)\] \[[SecCont](https://arxiv.org/pdf/2307.05605)\] \[[Sherlock](https://ieeexplore.ieee.org/iel7/9307608/9307628/09307656.pdf)\]
+- **Software Productivity** \[[LAC2R](https://arxiv.org/pdf/2505.15858)\] \[[ASE'21](https://ieeexplore.ieee.org/iel7/9678507/9678392/09678705.pdf)\] \[[IPSynth](https://arxiv.org/abs/2403.10836)\] \[[ICPC'21](https://ieeexplore.ieee.org/abstract/document/9462989)\] \[[CONSTRUCT](https://arxiv.org/pdf/2308.00250)\]
 
-![Announcement](/assets/images/hiclipart_announcement.png){: width="50" } <b>I'm on the academic job market for a start date of August 2024.</b> Please find my [CV](/assets/docs/Ali_Shokri-CV-2025.pdf), [research statement](/assets/docs/Ali_Research_Statement.pdf), and [teaching statement](/assets/docs/Ali_Teaching_Statement.pdf).
-</div-->
-
-<!--div style="font-size: 0.95em; padding: 0.1em 0.50em; border-radius: 0.5em; border: 1px solid #3853a470; background: #f5f6f7cf;" markdown="1"-->
-
-
-
-<p> </p>
-# Research interests
-<!--
-- Program analysis \[[ArCode](https://ieeexplore.ieee.org/document/9426773)\]\[[Seneca](https://dl.acm.org/doi/10.1145/3649851)\]\[[ICPC](https://ieeexplore.ieee.org/abstract/document/9462989)\]\[[DepRes](https://arxiv.org/pdf/2108.01165)\]
-- Program Synthesis \[[ASE'21](https://ieeexplore.ieee.org/iel7/9678507/9678392/09678705.pdf)\] \[[IPSynth](https://arxiv.org/abs/2403.10836)\] \[[CONSTRUCT](https://arxiv.org/pdf/2308.00250)\]
-- Software Security \[[SecCont](https://arxiv.org/pdf/2307.05605)\]\[[Sherlock](https://ieeexplore.ieee.org/iel7/9307608/9307628/09307656.pdf)\]
--->
-<!--
-- Program analysis \[[ICSE'25](https://arxiv.org/pdf/2501.17766)\]\[[OOPSLA'24](https://dl.acm.org/doi/10.1145/3649851)\]\[[ICSA'21](https://ieeexplore.ieee.org/document/9426773)\]\[[ICPC'21](https://ieeexplore.ieee.org/abstract/document/9462989)\]\[[DepRes](https://arxiv.org/pdf/2108.01165)\]
-- Program Synthesis \[[ASE'21](https://ieeexplore.ieee.org/iel7/9678507/9678392/09678705.pdf)\] \[[IPSynth](https://arxiv.org/abs/2403.10836)\] \[[CONSTRUCT](https://arxiv.org/pdf/2308.00250)\]
-- Software Security \[[SecCont](https://arxiv.org/pdf/2307.05605)\]\[[Sherlock](https://ieeexplore.ieee.org/iel7/9307608/9307628/09307656.pdf)\]
--->
-- Software Quality \[[ICSE'25](https://arxiv.org/pdf/2501.17766)\]\[[OOPSLA'24](https://dl.acm.org/doi/10.1145/3649851)\]\[[ICSA'21](https://ieeexplore.ieee.org/document/9426773)\]\[[DepRes](https://arxiv.org/pdf/2108.01165)\]\[[SecCont](https://arxiv.org/pdf/2307.05605)\]\[[Sherlock](https://ieeexplore.ieee.org/iel7/9307608/9307628/09307656.pdf)\]
-- Software Productivity \[[LAC2R](https://arxiv.org/pdf/2505.15858)\] \[[ASE'21](https://ieeexplore.ieee.org/iel7/9678507/9678392/09678705.pdf)\] \[[IPSynth](https://arxiv.org/abs/2403.10836)\]\[[ICPC'21](https://ieeexplore.ieee.org/abstract/document/9462989)\]\[[CONSTRUCT](https://arxiv.org/pdf/2308.00250)\]
-
-<p> </p>
-# Teaching
+## Teaching
 
 - Fall 2025, Fall 2026: [COSC 4315 - Programming Languages and Paradigms](https://uh.simplesyllabus.com/en-US/doc/4kg2x75pu/Fall-2025-COSC-4315-26604-?mode=view)
-- Spring 2026: [COSC 6386 - Program Analysis and Testing](#)
+- Spring 2026: COSC 6386 - Program Analysis and Testing
 
 
-# News & announcements
+## News & announcements
 <ul class="news-list" id="newsList">
   <li>
     <span class="news-date">May 2025</span>
@@ -101,6 +58,11 @@ Please find my [CV](/assets/docs/Ali Shokri-CV-2025.pdf), [research statement](/
       <p class="news-title">Our paper on formally-verified binary analysis got conditionally accepted to <a href="https://conf.researchr.org/track/icse-2025/icse-2025-research-track">ICSE'25</a> research track.</p>
     </div>
   </li>
+</ul>
+
+<details class="news-archive">
+  <summary>View older news</summary>
+  <ul class="news-list">
   <li>
     <span class="news-date">Apr 2024</span>
     <div class="news-content">
@@ -197,33 +159,5 @@ Please find my [CV](/assets/docs/Ali Shokri-CV-2025.pdf), [research statement](/
       <p class="news-title">My research won the Research Competition Award at <a href="https://conf.researchr.org/track/ase-2021/ase-2021-student-research-competition">ASE'21</a>.</p>
     </div>
   </li>
-</ul>
-
-<button id="loadMoreBtn" style="margin-top: 10px;">Load more</button>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  const list = document.querySelectorAll("#newsList li");
-  const loadMoreBtn = document.getElementById("loadMoreBtn");
-  let visibleCount = 4;
-
-  list.forEach((item, index) => {
-    if (index >= visibleCount) item.style.display = "none";
-  });
-
-  loadMoreBtn.addEventListener("click", () => {
-    let shownCount = 0;
-    list.forEach((item) => {
-      if (item.style.display === "none" && shownCount < 4) {
-        item.style.display = "block";
-        shownCount++;
-      }
-    });
-
-    const hiddenItems = Array.from(list).filter(item => item.style.display === "none");
-    if (hiddenItems.length === 0) {
-      loadMoreBtn.style.display = "none";
-    }
-  });
-});
-</script>
+  </ul>
+</details>

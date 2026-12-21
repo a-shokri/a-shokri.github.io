@@ -27,3 +27,6 @@ group :jekyll_plugins do
 end
 
 gem "webrick", "~> 1.8"
+
+# Jekyll 3's logger is incompatible with logger 1.6 and newer.
+gem "logger", "~> 1.5.0"

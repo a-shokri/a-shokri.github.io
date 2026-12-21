@@ -1,0 +1,156 @@
+/* A light refresh of the original Academic Pages design. */
+$site-navy: #1d1d3e;
+$site-blue: #245ca8;
+$site-text: #344054;
+$site-border: #e1e7f0;
+
+body {
+  background: #fff;
+  color: $site-text;
+  line-height: 1.7;
+}
+
+a { color: $site-blue; }
+a:hover { color: #153d78; }
+
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #f2a346;
+  outline-offset: 3px;
+}
+
+strong { color: inherit; }
+
+.masthead {
+  background: $site-navy;
+  border-bottom: 3px solid #3d76c4;
+}
+
+.masthead__inner-wrap { padding: .5em 1em; }
+
+.greedy-nav {
+  background: transparent;
+  font-size: .82em;
+
+  a { color: #fff; }
+  a:hover { color: #dbeaff; }
+  button { background: #345d9b; border-radius: 5px; }
+  .visible-links a::before { background: #8fc0ff; }
+  .hidden-links { background: $site-navy; border-color: #445179; }
+  .hidden-links a { color: #fff; }
+  .hidden-links a:hover { color: $site-navy; }
+  .hidden-links::after { border-bottom-color: $site-navy; }
+}
+
+.masthead__menu-item--lg a {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+}
+
+#main { margin-top: 2.5em; margin-bottom: 4em; }
+
+.sidebar {
+  color: #526175;
+
+  .author__name {
+    color: $site-navy;
+    font-size: 1.05em;
+    text-align: left;
+  }
+
+  p, li { font-size: .78em; line-height: 1.6; }
+}
+
+.author__avatar img {
+  padding: 4px;
+  border: 1px solid #d9e3f2;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.author__urls a { color: #344054; font-size: 1em; }
+.author__urls a:hover, .author__urls i { color: $site-blue; }
+.author__bio b { color: $site-navy; }
+
+.page__title {
+  color: $site-navy;
+  font-size: 2em;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+
+.page__content {
+  color: $site-text;
+  font-size: .9em;
+  line-height: 1.8;
+
+  a {
+    color: $site-blue;
+    text-decoration: underline;
+    text-decoration-color: #a9c8eb;
+    text-underline-offset: .18em;
+  }
+
+  a:hover { color: #153d78; text-decoration-color: currentColor; }
+  h2 { margin-top: 2em; padding-bottom: .45em; color: #253f79; border-color: $site-border; font-size: 1.35em; }
+  h3 { color: #345893; }
+  li { margin-bottom: .35em; }
+}
+
+.student-note {
+  margin: 1.4em 0;
+  padding: 1em 1.25em;
+  border-left: 4px solid #e99032;
+  border-radius: 0 6px 6px 0;
+  background: #fff7eb;
+  font-size: .95em;
+
+  p:last-child { margin-bottom: 0; }
+  strong { color: #694212; }
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  li {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 1em;
+    margin: 0;
+    padding: .9em 0;
+    border-bottom: 1px solid $site-border;
+    &::before { display: none; }
+  }
+}
+
+.news-date { color: #355f99; font-size: .8em; font-weight: 700; }
+.news-content { padding: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.news-title { font-size: .95em; }
+.news-archive { margin-top: 1em; }
+.news-archive summary { color: $site-blue; cursor: pointer; font-size: .9em; font-weight: 700; }
+
+.page__footer { background: #f3f6fa; border-color: $site-border; }
+.page__footer a { color: $site-blue; }
+
+@media (min-width: 925px) {
+  #main { max-width: 1200px; }
+  .sidebar { width: 20%; margin-right: 0; }
+  .page { width: 75%; margin-left: 5%; padding-left: 0; padding-right: 0; }
+  .author__avatar img { max-width: 190px; }
+}
+
+@media (max-width: 924px) {
+  #main { margin-top: 2em; }
+  .sidebar { margin-bottom: 2em; }
+  .author__avatar { width: 72px; }
+  .author__content { line-height: 1.4; }
+}
+
+@media (max-width: 600px) {
+  .masthead__inner-wrap { padding: .4em .7em; }
+  .masthead__menu-item--lg { padding-right: 0; }
+  .page__title { font-size: 1.8em; }
+  .news-list li { grid-template-columns: 1fr; gap: .1em; }
+}
