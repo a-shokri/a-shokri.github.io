@@ -33,7 +33,16 @@ strong { color: inherit; }
 
   a { color: #fff; }
   a:hover { color: #dbeaff; }
-  button { background: #345d9b; border-radius: 5px; }
+  button {
+    top: 50%;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 5px;
+    background: #345d9b;
+    transform: translateY(-50%);
+  }
+  .navicon { display: block; }
   .visible-links a::before { background: #8fc0ff; }
   .hidden-links { background: $site-navy; border-color: #445179; }
   .hidden-links a { color: #fff; }
