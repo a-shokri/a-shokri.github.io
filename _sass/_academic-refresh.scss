@@ -48,6 +48,9 @@ strong { color: inherit; }
   .hidden-links a { color: #fff; }
   .hidden-links a:hover { color: $site-navy; }
   .hidden-links::after { border-bottom-color: $site-navy; }
+  .visible-links a[aria-current="page"] { font-weight: 700; }
+  .visible-links a[aria-current="page"]::before { transform: scaleX(1); }
+  .hidden-links a[aria-current="page"] { border-radius: 4px; background: #345d9b; color: #fff; font-weight: 700; }
 }
 
 .masthead__menu-item--lg a {
@@ -118,6 +121,20 @@ strong { color: inherit; }
   strong { color: #694212; }
 }
 
+.course-level {
+  display: inline-block;
+  margin-right: .35em;
+  padding: .15em .55em;
+  border-radius: 4px;
+  font-size: .8em;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+
+  &--undergraduate { background: #e8f1fc; color: #1d4e89; }
+  &--graduate { background: #eeeafa; color: #4f3986; }
+}
+
 .news-list {
   margin: 0;
   padding: 0;
@@ -128,17 +145,126 @@ strong { color: inherit; }
     grid-template-columns: 90px 1fr;
     gap: 1em;
     margin: 0;
-    padding: .9em 0;
+    padding: .25em 0;
     border-bottom: 1px solid $site-border;
     &::before { display: none; }
   }
 }
 
 .news-date { color: #355f99; font-size: .8em; font-weight: 700; }
-.news-content { padding: 0; border-radius: 0; background: transparent; box-shadow: none; }
-.news-title { font-size: .95em; }
+.page__content .news-list > li { margin: 0; line-height: 1.5; }
+.news-content { margin: 0; padding: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.page__content .news-title { margin: 0; font-size: .95em; line-height: 1.5; }
 .news-archive { margin-top: 1em; }
 .news-archive summary { color: $site-blue; cursor: pointer; font-size: .9em; font-weight: 700; }
+
+.page__content .awards-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0 0 .6em;
+    padding: .6em .8em;
+    border-left: 3px solid #3d76c4;
+    border-radius: 0 4px 4px 0;
+    background: #f8faff;
+  }
+
+  h2 { margin: 0 0 .1em; padding: 0; border: 0; color: $site-navy; font-size: 1em; }
+  p { margin: 0; font-size: .95em; line-height: 1.6; }
+}
+
+.page__content {
+  .service-panel, .service-list li {
+    margin: 0 0 .6em;
+    padding: .6em .8em;
+    border-left: 3px solid #3d76c4;
+    border-radius: 0 4px 4px 0;
+    background: #f8faff;
+    font-size: .95em;
+    line-height: 1.6;
+  }
+
+  .service-panel p { margin: 0 0 .5em; }
+  .service-panel p:last-child { margin-bottom: 0; }
+  .service-list ul { margin: 0; padding: 0; list-style: none; }
+  .service-list strong { color: $site-navy; }
+}
+
+.page__content .publications-list {
+  h3 { margin: 1.6em 0 .5em; color: #253f79; font-size: 1.1em; }
+  h2 { margin: 2em 0 .7em; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li {
+    margin: 0 0 .6em;
+    padding: .6em .8em;
+    border-left: 3px solid #3d76c4;
+    border-radius: 0 4px 4px 0;
+    background: #f8faff;
+    font-size: .95em;
+    line-height: 1.6;
+  }
+  strong { color: $site-navy; }
+}
+
+.education-page {
+  section + section { margin-top: 1.6em; }
+  h2 { margin: 0 0 .6em; }
+
+  .education-degrees, .education-schools, .education-genealogy {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .education-degrees > li {
+    margin: 0 0 .35em;
+    padding: .45em .8em;
+    border-left: 3px solid #3d76c4;
+    border-radius: 0 4px 4px 0;
+    background: #f8faff;
+  }
+
+  .education-degrees h3 { display: inline; margin: 0; color: $site-navy; font-size: 1em; line-height: 1.4; }
+  .education-degrees p { display: inline; margin: 0; color: #526175; font-size: .95em; }
+  .education-degrees p::before { content: " · "; }
+
+  .education-schools > li {
+    margin: 0;
+    padding: .15em 0;
+  }
+
+  .education-lineage summary { color: $site-blue; cursor: pointer; font-size: .9em; font-weight: 700; }
+
+  .education-genealogy {
+    margin: .8em 0 0 .35em;
+    padding-left: 1.3em;
+    border-left: 2px solid #d6e4f6;
+  }
+
+  .education-genealogy > li {
+    position: relative;
+    margin: 0;
+    padding: 0 0 .5em;
+    line-height: 1.5;
+    &::before {
+      position: absolute;
+      top: .45em;
+      left: -1.65em;
+      width: .6em;
+      height: .6em;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      background: #3d76c4;
+      box-shadow: 0 0 0 1px #3d76c4;
+      content: "";
+    }
+  }
+
+  .education-genealogy strong { display: block; color: $site-navy; }
+  .education-genealogy span { color: #526175; font-size: .9em; }
+}
 
 .page__footer { background: #f3f6fa; border-color: $site-border; }
 .page__footer a { color: $site-blue; }

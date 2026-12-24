@@ -28,8 +28,8 @@ During my Ph.D., as a Research Intern, I had the privilege to collaborate with b
 
 ## Teaching
 
-- Fall 2025, Fall 2026: [COSC 4315 - Programming Languages and Paradigms](https://uh.simplesyllabus.com/en-US/doc/4kg2x75pu/Fall-2025-COSC-4315-26604-?mode=view)
-- Spring 2026: COSC 6386 - Program Analysis and Testing
+- <span class="course-level course-level--undergraduate">Undergraduate</span> COSC 4315 - Programming Languages and Paradigms \[[Fall'25](https://uh.simplesyllabus.com/en-US/doc/4kg2x75pu/Fall-2025-COSC-4315-26604-?mode=view)\], \[[Fall'26](https://uh.simplesyllabus.com/en-US/doc/6e4qfatw6/Fall-2026-COSC-4315-26166-Programming-Languages-and-Paradigms?mode=view)\]
+- <span class="course-level course-level--graduate">Graduate / PhD</span> COSC 6386 - Program Analysis and Testing \[[Spring'26](https://uh.simplesyllabus.com/en-US/doc/ail6pyv4v/Spring-2026-COSC-6386-20373-Prgrm-Analys-&-Testing?mode=view)\], \[[Spring'27](https://uh.simplesyllabus.com/en-US/doc/lgnabcttv/Spring-2027-COSC-6386-19349-Prgrm-Analys-&-Testing?mode=view)\]
 
 
 ## News & announcements
