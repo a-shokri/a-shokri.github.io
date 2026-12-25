@@ -11,7 +11,7 @@ author_profile: true
 <div class="service-panel" markdown="1">
 Reviewer: [IEEE Transactions on Software Engineering (TSE)](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=32) · [IEEE Software](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=52) · [Journal of Systems & Software (JSS)](https://www.journals.elsevier.com/journal-of-systems-and-software) · [e-Informatica Software Engineering Journal (EISEJ)](https://www.e-informatyka.pl).
 
-Sub-reviewer: [ACM Transactions on Software Engineering and Methodology (ToSEM)](https://dl.acm.org/journal/tosem).
+<!-- Sub-reviewer: [ACM Transactions on Software Engineering and Methodology (ToSEM)](https://dl.acm.org/journal/tosem). -->
 </div>
 
 ## Conferences (PC Member)
