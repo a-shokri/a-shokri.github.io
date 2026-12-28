@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a tenure-track Assistant Professor in the [Department of Computer Science](https://www.uh.edu/nsm/computer-science/) at the [University of Houston](https://www.uh.edu).
+I am a tenure-track Assistant Professor in the [Department of Computer Science](https://www.uh.edu/nsm/computer-science/) at the [University of Houston](https://www.uh.edu), where I direct the [Productivity and Security in Software Systems (PaSS) Lab](https://pass-uh.github.io/).
 
 <div class="student-note" markdown="1">
 **For UH master's students:** If you're a current Master's student in the CS or a related department at UH and are interested in working with me on a research project, thesis, or capstone related to **Automated Software Productivity** (code synthesis and translation) and **Code Reliability and Quality** (bug detection and security assurance), feel free to reach out. Please note that we're not hiring for RA or TA positions at the moment, but I'd be happy to hear from you if you're looking for an advisor or a voluntary research experience and are interested in publishing in top-ranked conferences in the field.
