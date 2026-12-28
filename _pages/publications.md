@@ -10,11 +10,13 @@ The full record of my publications is available on [Google Scholar](https://scho
 
 <div class="publications-list" markdown="1">
 ### 2026
+- **Making Opaque AI Systems Auditable through Synthesized Surrogate Programs**  
+	Hussain, A., Ashfaq, S., Hasan, M.R., Bagheri, H. and Shokri, A. arXiv preprint; permanent link forthcoming. <a href="{{ '/files/AI2Code.pdf' | relative_url }}" download>Download PDF</a>
 - **[What Passing Tests Fail to Reveal About Automated C-to-Rust Translation](https://arxiv.org/abs/2612.35176)**  
 	Zarkouei, S.A.M.K. and Shokri, A. arXiv preprint arXiv:2612.35176.
 - **[ENCRUST: Encapsulated Substitution and Agentic Refinement on a Live Scaffold for Safe C-to-Rust Translation](https://arxiv.org/abs/2604.04527)**  
 	Sim, H., Cho, H., Shokri, A., Fu, Z. and Ravindran, B. arXiv preprint arXiv:2604.04527.
-- **RepairFormer: Automated Repair of Structured Inputs Using Transformers**  
+- **[RepairFormer: Automated Repair of Structured Inputs Using Transformers](https://doi.org/10.1145/3837729.3840497)**  
 	Paul, O., King, T.J. and Shokri, A. Companion Proceedings of the 2026 ACM SIGPLAN SPLASH, pp. 186–191.
 
 ### 2025

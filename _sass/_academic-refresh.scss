@@ -1,8 +1,10 @@
 /* A light refresh of the original Academic Pages design. */
 $site-navy: #1d1d3e;
 $site-blue: #245ca8;
-$site-text: #344054;
-$site-border: #e1e7f0;
+$site-text: #383433;
+$site-border: #e9ddd0;
+$site-panel: #faf9f7;
+$site-accent: #ad6339;
 
 body {
   background: #fff;
@@ -22,7 +24,7 @@ strong { color: inherit; }
 
 .masthead {
   background: $site-navy;
-  border-bottom: 3px solid #3d76c4;
+  border-bottom: 3px solid $site-accent;
 }
 
 .masthead__inner-wrap { padding: .5em 1em; }
@@ -121,6 +123,18 @@ strong { color: inherit; }
   strong { color: #694212; }
 }
 
+.research-selected-label {
+  display: inline-block;
+  margin-right: .25em;
+  padding: .1em .45em;
+  border-radius: 4px;
+  background: #f3e2d1;
+  color: #774122;
+  font-size: .78em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .course-level {
   display: inline-block;
   margin-right: .35em;
@@ -166,9 +180,9 @@ strong { color: inherit; }
   > li {
     margin: 0 0 .6em;
     padding: .6em .8em;
-    border-left: 3px solid #3d76c4;
+    border-left: 3px solid $site-accent;
     border-radius: 0 4px 4px 0;
-    background: #f8faff;
+    background: $site-panel;
   }
 
   h2 { margin: 0 0 .1em; padding: 0; border: 0; color: $site-navy; font-size: 1em; }
@@ -179,9 +193,9 @@ strong { color: inherit; }
   .service-panel, .service-list li {
     margin: 0 0 .6em;
     padding: .6em .8em;
-    border-left: 3px solid #3d76c4;
+    border-left: 3px solid $site-accent;
     border-radius: 0 4px 4px 0;
-    background: #f8faff;
+    background: $site-panel;
     font-size: .95em;
     line-height: 1.6;
   }
@@ -199,9 +213,9 @@ strong { color: inherit; }
   li {
     margin: 0 0 .6em;
     padding: .6em .8em;
-    border-left: 3px solid #3d76c4;
+    border-left: 3px solid $site-accent;
     border-radius: 0 4px 4px 0;
-    background: #f8faff;
+    background: $site-panel;
     font-size: .95em;
     line-height: 1.6;
   }
@@ -221,9 +235,9 @@ strong { color: inherit; }
   .education-degrees > li {
     margin: 0 0 .35em;
     padding: .45em .8em;
-    border-left: 3px solid #3d76c4;
+    border-left: 3px solid $site-accent;
     border-radius: 0 4px 4px 0;
-    background: #f8faff;
+    background: $site-panel;
   }
 
   .education-degrees h3 { display: inline; margin: 0; color: $site-navy; font-size: 1em; line-height: 1.4; }
@@ -266,7 +280,7 @@ strong { color: inherit; }
   .education-genealogy span { color: #526175; font-size: .9em; }
 }
 
-.page__footer { background: #f3f6fa; border-color: $site-border; }
+.page__footer { background: #f7f6f4; border-color: $site-border; }
 .page__footer a { color: $site-blue; }
 
 @media (min-width: 925px) {

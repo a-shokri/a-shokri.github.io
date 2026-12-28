@@ -23,8 +23,21 @@ During my Ph.D., as a Research Intern, I had the privilege to collaborate with b
 
 ## Research interests
 
-- **Software Quality** \[[ICSE'25](https://arxiv.org/pdf/2501.17766)\] \[[OOPSLA'24](https://dl.acm.org/doi/10.1145/3649851)\] \[[ICSA'21](https://ieeexplore.ieee.org/document/9426773)\] \[[DepRes](https://arxiv.org/pdf/2108.01165)\] \[[SecCont](https://arxiv.org/pdf/2307.05605)\] \[[Sherlock](https://ieeexplore.ieee.org/iel7/9307608/9307628/09307656.pdf)\]
-- **Software Productivity** \[[LAC2R](https://arxiv.org/pdf/2505.15858)\] \[[ASE'21](https://ieeexplore.ieee.org/iel7/9678507/9678392/09678705.pdf)\] \[[IPSynth](https://arxiv.org/abs/2403.10836)\] \[[ICPC'21](https://ieeexplore.ieee.org/abstract/document/9462989)\] \[[CONSTRUCT](https://arxiv.org/pdf/2308.00250)\]
+My research lies at the intersection of software engineering, programming languages, artificial intelligence, and security. I study automated techniques for analyzing, testing, synthesizing, and translating programs, with applications to reliable software and auditable AI systems.
+
+### Software Quality and Security
+
+- **Program analysis and assurance:** Static, dynamic, and hybrid analysis; verification; and security assessment.  
+  <span class="research-selected-label">Selected papers:</span> [AI2Code (2026)]({{ '/files/AI2Code.pdf' | relative_url }}) · [ICSE’25](https://arxiv.org/abs/2501.17766) · [OOPSLA’24](https://doi.org/10.1145/3649851)
+- **Software testing and validation:** Fuzzing, test-input repair, and evaluating translated software.  
+  <span class="research-selected-label">Selected papers:</span> [ISSTA’26](https://doi.org/10.1145/3837729.3840497) · [What Passing Tests Fail to Reveal (2026)](https://arxiv.org/abs/2612.35176)
+
+### Software Construction and Evolution
+
+- **Software migration:** Automated code translation and modernization.  
+  <span class="research-selected-label">Selected papers:</span> [ENCRUST (2026)](https://arxiv.org/abs/2604.04527) · [LAC2R (2025)](https://arxiv.org/abs/2505.15858)
+- **Program synthesis and implementation:** Synthesizing code for architectural tactics and guiding their implementation with framework API recommendations.  
+  <span class="research-selected-label">Selected papers:</span> [IPSynth (2024)](https://arxiv.org/abs/2403.10836) · [ICSA’21](https://arxiv.org/abs/2102.08372) · [ICPC’21](https://arxiv.org/abs/2103.06735) · [ASE’21](https://arxiv.org/abs/2108.07117)
 
 ## Teaching
 
