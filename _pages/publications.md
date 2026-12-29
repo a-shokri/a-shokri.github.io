@@ -10,8 +10,8 @@ The full record of my publications is available on [Google Scholar](https://scho
 
 <div class="publications-list" markdown="1">
 ### 2026
-- **Making Opaque AI Systems Auditable through Synthesized Surrogate Programs**  
-	Hussain, A., Ashfaq, S., Hasan, M.R., Bagheri, H. and Shokri, A. arXiv preprint; permanent link forthcoming. <a href="{{ '/files/AI2Code.pdf' | relative_url }}" download>Download PDF</a>
+- **[Making Opaque AI Systems Auditable through Synthesized Surrogate Programs](https://arxiv.org/abs/2612.42552)**  
+	Hussain, A., Ashfaq, S., Hasan, M.R., Bagheri, H. and Shokri, A. arXiv preprint arXiv:2612.42552.
 - **[What Passing Tests Fail to Reveal About Automated C-to-Rust Translation](https://arxiv.org/abs/2612.35176)**  
 	Zarkouei, S.A.M.K. and Shokri, A. arXiv preprint arXiv:2612.35176.
 - **[ENCRUST: Encapsulated Substitution and Agentic Refinement on a Live Scaffold for Safe C-to-Rust Translation](https://arxiv.org/abs/2604.04527)**  

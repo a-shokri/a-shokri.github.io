@@ -28,7 +28,7 @@ My research lies at the intersection of software engineering, programming langua
 ### Software Quality and Security
 
 - **Program analysis and assurance:** Static, dynamic, and hybrid analysis; verification; and security assessment.  
-  <span class="research-selected-label">Selected papers:</span> [AI2Code (2026)]({{ '/files/AI2Code.pdf' | relative_url }}) · [ICSE’25](https://arxiv.org/abs/2501.17766) · [OOPSLA’24](https://doi.org/10.1145/3649851)
+  <span class="research-selected-label">Selected papers:</span> [AI2Code (2026)](https://arxiv.org/abs/2612.42552) · [ICSE’25](https://arxiv.org/abs/2501.17766) · [OOPSLA’24](https://doi.org/10.1145/3649851)
 - **Software testing and validation:** Fuzzing, test-input repair, and evaluating translated software.  
   <span class="research-selected-label">Selected papers:</span> [ISSTA’26](https://doi.org/10.1145/3837729.3840497) · [What Passing Tests Fail to Reveal (2026)](https://arxiv.org/abs/2612.35176)
 
