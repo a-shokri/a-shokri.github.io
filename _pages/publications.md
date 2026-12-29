@@ -18,6 +18,8 @@ The full record of my publications is available on [Google Scholar](https://scho
 	Sim, H., Cho, H., Shokri, A., Fu, Z. and Ravindran, B. arXiv preprint arXiv:2604.04527.
 - **[RepairFormer: Automated Repair of Structured Inputs Using Transformers](https://doi.org/10.1145/3837729.3840497)**  
 	Paul, O., King, T.J. and Shokri, A. Companion Proceedings of the 2026 ACM SIGPLAN SPLASH, pp. 186–191.
+- **ReachForge: Plan-Guided Synthesis of Vulnerability-Directed Fuzz Harnesses**  
+	Tiwari, S., Shokri, A., Fu, Z. and Ravindran, B.
 
 ### 2025
 - **[Search-Based Multi-Trajectory Refinement for Safe C-to-Rust Translation with Large Language Models](https://arxiv.org/abs/2505.15858v3)**  
